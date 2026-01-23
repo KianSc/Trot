@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="time_evolution.png" width="600" />
-  <p><em>Simulated dynamics of Quantum system under time evolution with Trotterization. </em></p>
+  <p><em>Simulated dynamics of a quantum system under time evolution with Trotterization. </em></p>
 </div>
 
 ## Overview
